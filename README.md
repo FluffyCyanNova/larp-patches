@@ -4,7 +4,7 @@ Patches for **larp** (CNF-Larp, a fork of the VIctory compatibility layer).
 
 ## `cnflarp-890uhjwg-be5868be-streamline-dlssg-mfg-20261206.patch`
 
-Applies to **890uhjwg/CNF-Larp** at commit `be5868be`.
+Applies to **[890uhjwg/CNF-Larp](https://git.gtahub.st/890uhjwg/CNF-Larp)** at commit `be5868be`.
 
 ### What it does
 
@@ -41,7 +41,7 @@ download.
 **2. Get the source and apply the patch**
 
 ```
-git clone <890uhjwg/CNF-Larp repository> larp
+git clone https://git.gtahub.st/890uhjwg/CNF-Larp.git larp
 cd larp
 git checkout be5868be
 git apply --whitespace=nowarn cnflarp-890uhjwg-be5868be-streamline-dlssg-mfg-20261206.patch
